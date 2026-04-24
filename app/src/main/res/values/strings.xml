@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">LiteTOTP</string>
+    <string name="about_page_title">关于</string>
+    <string name="version_label">版本：</string>
+    <string name="app_description">一个简洁的 TOTP 管理器。</string>
+
+</resources>
